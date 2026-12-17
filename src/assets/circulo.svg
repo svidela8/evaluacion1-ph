@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" width="220" height="140">
+  <circle cx="110" cy="70" r="50" fill="rgba(56, 128, 255, 0.15)" stroke="#3880ff" stroke-width="3" />
+  <line x1="110" y1="70" x2="160" y2="70" stroke="#eb445a" stroke-width="2.5" />
+  <circle cx="110" cy="70" r="3" fill="#eb445a" />
+  <text x="132" y="63" fill="#eb445a" font-family="Arial, sans-serif" font-size="16" font-weight="bold">r</text>
+</svg>
